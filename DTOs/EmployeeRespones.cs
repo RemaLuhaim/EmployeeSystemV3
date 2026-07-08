@@ -1,6 +1,7 @@
 using System;
-using EmployeeSystem.Models;
 using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
+using EmployeeSystem.Models;
 
 
 namespace EmployeeSystem.DTOs
@@ -10,7 +11,7 @@ namespace EmployeeSystem.DTOs
     public class EmployeeRespones
     {
 
-    
+        [JsonIgnore]
         public string ENum { get; set; }
         public EmployeeDep EmpDep { get; set; }
         public string FullName { get; set; }

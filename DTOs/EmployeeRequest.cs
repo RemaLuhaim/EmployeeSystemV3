@@ -10,6 +10,7 @@ namespace EmployeeSystem.DTOs {
 
         [Required]
         public string ENum { get; set; }
+
         public EmployeeDep EmpDep { get; set; }
         [Required]
         public string Email { get; set; }
@@ -17,6 +18,7 @@ namespace EmployeeSystem.DTOs {
         public string FullName { get; set; }
         [Required]
         public ReqType EmpReq { get; set; }
+        //[JsonIgnore] better used when a third-party API is used
 
 
 
