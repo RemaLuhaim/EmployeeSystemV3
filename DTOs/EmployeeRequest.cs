@@ -15,7 +15,7 @@ namespace EmployeeSystem.DTOs {
         [Required]
         public string Email { get; set; }
         [Required]
-        public string FullName { get; set; }
+        public string UserName { get; set; }
         [Required]
         public ReqType EmpReq { get; set; }
         //[JsonIgnore] better used when a third-party API is used

@@ -5,9 +5,9 @@ using Microsoft.EntityFrameworkCore;
 namespace EmployeeSystem.Data
 {
 
-    public class ClinicDbContext : DbContext 
+    public class EmployeeSystemDbContext : DbContext 
     {
-        public ClinicDbContext(DbContextOptions<ClinicDbContext> options)
+        public EmployeeSystemDbContext(DbContextOptions<EmployeeSystemDbContext> options)
             : base(options)
         {
         }

@@ -8,7 +8,7 @@ namespace EmployeeSystem.DTOs
 {
 
 
-    public class EmployeeRespones
+    public class EmployeeRespons
     {
 
         [JsonIgnore]
