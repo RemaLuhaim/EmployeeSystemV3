@@ -17,7 +17,7 @@ namespace EmployeeSystem.DTOs
         public string FullName { get; set; }
         public string DateOfBirth { get; set; }
         public ReqType EmpReq { get; set; }
-        public string TimeOfReq { get; set; } = DateTime.Now.ToString("yyyy-mm-dd");
+        public string DateOfReq { get; set; } = DateTime.Now.ToString("yyyy-mm-dd");
         public string Status { get; set; } = "Pending";
 
 

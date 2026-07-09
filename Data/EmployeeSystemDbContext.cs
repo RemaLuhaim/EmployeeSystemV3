@@ -1,4 +1,3 @@
-using System.Numerics;
 using EmployeeSystem.Models;
 using Microsoft.EntityFrameworkCore;
 
@@ -14,7 +13,7 @@ namespace EmployeeSystem.Data
 
         public DbSet<EmployeeDep> EmployeeDepartment { get; set; } //Tables
         public DbSet<EmployeeInfo> EmployeeInformations { get; set; }
-        public DbSet<EmployeeReq> EmployeeRequest { get; set; }
+        public DbSet<EmployeeReq> EmployeeRequests { get; set; }
     }
 
 

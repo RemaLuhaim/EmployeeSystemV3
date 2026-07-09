@@ -8,7 +8,7 @@ namespace EmployeeSystem.Models
         public int Id { get; set; }
 
         public string Status { get; set; } = "Pending";
-        public string TimeOfReq { get; set; } = DateTime.Now.ToString("yyyy-mm-dd");
+        public string DateOfReq { get; set; } = DateTime.Now.ToString("yyyy-mm-dd");
         public ReqType EmpReq { get; set; }
 
 
