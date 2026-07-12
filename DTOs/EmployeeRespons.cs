@@ -13,6 +13,7 @@ namespace EmployeeSystem.DTOs
 
         [JsonIgnore]
         public string ENum { get; set; }
+        
         public EmployeeDep EmpDep { get; set; }
         public string FullName { get; set; }
         public string DateOfBirth { get; set; }
